@@ -1,0 +1,10 @@
+.github
+docs
+owner-panel
+tests
+*.md
+!README.md
+Dockerfile
+render.yaml
+docker-compose.yml
+.env.demo.example
